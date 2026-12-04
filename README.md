@@ -1,2 +1,5 @@
-# Crux Sancta V5
-Upload the contents to the root of the existing GitHub Pages repository. Keep assets/ intact. All eight pages are included. V5 adds five shop vacuum photographs and one slicer screenshot to the existing 25 photographs. Cost inventory remains preliminary.
+# Crux Sancta
+
+Static GitHub Pages website. Edit the individual HTML pages, assets/style.css, or assets/site.js.
+
+project-log.md preserves the recovered narratives and screenshot transcriptions supplied for this revision, including subsequent corrections. It is not a complete export of the original conversations.

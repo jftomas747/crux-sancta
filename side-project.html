@@ -1,3 +1,100 @@
 <!DOCTYPE html>
-
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Side Project | Crux Sancta</title><link href="assets/style.css" rel="stylesheet"/></head><body><header><a class="brand" href="index.html"><svg aria-hidden="true" fill="#c4a36a" viewbox="0 0 140 140" width="46"><path d="M64 15H76V125H64Z M15 64H125V76H15Z M52 15H88V24H52Z M52 116H88V125H52Z M15 52H24V88H15Z M116 52H125V88H116Z"></path><path d="M-3 -12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" transform="translate(42 42)"></path><path d="M-3 -12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" transform="translate(98 42)"></path><path d="M-3 -12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" transform="translate(42 98)"></path><path d="M-3 -12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" transform="translate(98 98)"></path></svg> CRUX SANCTA</a><a href="https://jftomas747.github.io/" style="color:inherit">Engineering portfolio</a></header><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="fabrication.html">Fabrication</a><a href="engineering.html">Engineering</a><a aria-current="page" href="side-project.html">Side Project</a><a href="cost-analysis.html">Cost Analysis</a><a href="gallery.html">Gallery</a><a href="dedication.html">Dedication</a></nav><div class="pagehead"><small>Crux Sancta / Project documentation</small><h1>Side Project</h1></div><div class="layout"><aside class="toc"><strong>On this page</strong><a href="#side">Side project: shop vac drain cap</a><a href="#side-0">Reverse engineering</a><a href="#side-1">Prototype progression</a><a href="#side-2">Seal development</a><a href="#side-expanded">Why the repair became part of the project</a></aside><main><section id="side"><div class="kicker">08 / CRUX SANCTA</div><h2>Side project: shop vac drain cap</h2><p>A missing DeWalt DXV08SL-QTA drain cap prompted reverse engineering. Measured thread major diameter was approximately 45.60 mm, minor diameter 41.75 mm, pitch 3.333 mm and thread height 16 mm. Iterative SolidWorks helix and sweep test rings led to V4.5, followed by a five-wall PETG cap with grip features and a TPU gasket. The user reported an airtight fit.</p><div class="detail" id="side-0"><h3>Reverse engineering</h3><p>Measured major and minor thread diameters imply a radial depth of approximately 1.93 mm. The 16 mm threaded height spans about 4.8 pitches. A single-start helix and swept cut were modeled in SolidWorks; handedness was checked from the viewing direction.</p><figure><a href="assets/images/1000038683.jpg"><img alt="SolidWorks internal thread geometry using a helix and swept cut." loading="lazy" src="assets/images/1000038683.jpg"/></a><figcaption>SolidWorks internal thread geometry using a helix and swept cut.</figcaption></figure></div><div class="detail" id="side-1"><h3>Prototype progression</h3><p>Test rings V2, V3, V3.5, V4 and V4.5 refined engagement. V4.5 used two wall loops for testing; the final orange PETG cap used five, with 45-degree chamfers and gear-like grip features.</p><figure><a href="assets/images/1000038686.jpg"><img alt="Three orange PETG test rings used to refine thread engagement." loading="lazy" src="assets/images/1000038686.jpg"/></a><figcaption>Three orange PETG test rings used to refine thread engagement.</figcaption></figure><figure><a href="assets/images/1000038691.jpg"><img alt="Successful test-ring engagement on the DeWalt drain port, with earlier prototypes below." loading="lazy" src="assets/images/1000038691.jpg"/></a><figcaption>Successful test-ring engagement on the DeWalt drain port, with earlier prototypes below.</figcaption></figure></div><div class="detail" id="side-2"><h3>Seal development</h3><p>A white TPU gasket was initially conceived as a ring with a 21.28 mm radius and 2 mm recess, then changed to a disc. The final cap was reported airtight in use; no quantitative leak-rate test was recorded.</p><figure><a href="assets/images/1000038724.jpg"><img alt="Final gear-grip PETG cap with white TPU disc gasket seated inside." loading="lazy" src="assets/images/1000038724.jpg"/></a><figcaption>Final gear-grip PETG cap with white TPU disc gasket seated inside.</figcaption></figure><figure><a href="assets/images/1000038723.jpg"><img alt="Completed replacement drain cap installed on the shop vacuum." loading="lazy" src="assets/images/1000038723.jpg"/></a><figcaption>Completed replacement drain cap installed on the shop vacuum.</figcaption></figure></div><div class="detail" id="side-expanded"><h3>Why the repair became part of the project</h3><p>The shop vacuum was needed to remove sanding dust from the corpus. Its missing drain cap made a small replacement part necessary. Instead of purchasing a replacement, the builder measured the existing threads and used SolidWorks to reverse engineer the interface.</p><p>Thread direction was initially confusing: a counterclockwise description from top to bottom corresponds to clockwise when viewed along the reverse traversal. Test rings isolated the thread fit before committing to a complete cap. V2, V3, V3.5, V4 and V4.5 represent successive fit trials; exact dimensional changes per iteration were not retained in the recovered log.</p><p>The final cap used transparent orange PETG, five walls instead of the two used on the V4.5 test ring, 45° chamfers and gear-like external grips. The white TPU seal changed from a ring to a disc. The reported outcome was “Shop vac is airtight.” This was a functional observation, not a measured leak rate.</p></div></section></main></div><footer>CRUX SANCTA · November–December 2026<br/><em>Gloria Deo Sanctissimo</em></footer></body></html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>Side Project | Crux Sancta</title>
+        <link href="assets/style.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <header>
+            <a class="brand" href="index.html">
+                <svg aria-hidden="true" fill="#c4a36a" viewbox="0 0 140 140" width="46">
+                    <path d="M64 15H76V125H64Z M15 64H125V76H15Z M52 15H88V24H52Z M52 116H88V125H52Z M15 52H24V88H15Z M116 52H125V88H116Z"></path>
+                    <path d="M-3 -12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" transform="translate(42 42)"></path>
+                    <path d="M-3 -12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" transform="translate(98 42)"></path>
+                    <path d="M-3 -12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" transform="translate(42 98)"></path>
+                    <path d="M-3 -12H3V-3H12V3H3V12H-3V3H-12V-3H-3Z" transform="translate(98 98)"></path>
+                </svg>
+                CRUX SANCTA
+            </a>
+            <a href="https://jftomas747.github.io/" style="color:inherit">Engineering portfolio</a>
+        </header>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="fabrication.html">Fabrication</a>
+            <a href="engineering.html">Engineering</a>
+            <a aria-current="page" href="side-project.html">Side Project</a>
+            <a href="cost-analysis.html">Cost Analysis</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="dedication.html">Dedication</a>
+        </nav>
+        <div class="pagehead">
+            <small>Crux Sancta / Project documentation</small>
+            <h1>Side Project</h1>
+        </div>
+        <div class="layout">
+            <aside class="toc">
+                <strong>On this page</strong>
+                <a href="#side">Side project: shop vac drain cap</a>
+                <a href="#side-0">Reverse engineering</a>
+                <a href="#side-1">Prototype progression</a>
+                <a href="#side-2">Seal development</a>
+                <a href="#side-expanded">Why the repair became part of the project</a>
+            </aside>
+            <main>
+                <!-- Side project: shop vac drain cap -->
+                <section id="side">
+                    <div class="kicker">
+                        08 / CRUX SANCTA
+                    </div>
+                    <h2>Side project: shop vac drain cap</h2>
+                    <p>I needed my DeWalt DXV08SL-QTA shop vacuum to clean up sanding dust from the corpus, but its drain cap was missing. Rather than purchase a replacement, I decided to reverse engineer it in SolidWorks and print my own.</p>
+                    <div class="detail" id="side-0">
+                        <h3>Reverse engineering</h3>
+                        <p>I measured the major diameter at approximately 45.60 mm, the minor diameter at 41.75 mm, the pitch at 3.333 mm and the threaded height at 16 mm. This gives a radial thread depth of about 1.93 mm and approximately 4.8 pitches. I modeled a single-start helix and swept cut in SolidWorks.</p>
+                        <figure>
+                            <a href="assets/images/1000038683.jpg"><img alt="SolidWorks internal thread geometry using a helix and swept cut." loading="lazy" src="assets/images/1000038683.jpg"/></a>
+                            <figcaption>SolidWorks internal thread geometry using a helix and swept cut.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="detail" id="side-1">
+                        <h3>Prototype progression</h3>
+                        <p>I printed test rings V2, V3, V3.5, V4 and V4.5 to refine the fit before printing the complete cap. V4.5 used two wall loops; for the final transparent orange PETG cap, I increased this to five and added 45° chamfers and gear-like grips.</p>
+                        <figure>
+                            <a href="assets/images/1000038686.jpg"><img alt="Three orange PETG test rings used to refine thread engagement." loading="lazy" src="assets/images/1000038686.jpg"/></a>
+                            <figcaption>Three orange PETG test rings used to refine thread engagement.</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="assets/images/1000038691.jpg"><img alt="Successful test-ring engagement on the DeWalt drain port, with earlier prototypes below." loading="lazy" src="assets/images/1000038691.jpg"/></a>
+                            <figcaption>Successful test-ring engagement on the DeWalt drain port, with earlier prototypes below.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="detail" id="side-2">
+                        <h3>Seal development</h3>
+                        <p>I initially designed a white TPU ring gasket with a radius of 21.28 mm and a 2 mm recess, then switched to a disc gasket. The final cap sealed the shop vacuum.</p>
+                        <figure>
+                            <a href="assets/images/1000038724.jpg"><img alt="Final gear-grip PETG cap with white TPU disc gasket seated inside." loading="lazy" src="assets/images/1000038724.jpg"/></a>
+                            <figcaption>Final gear-grip PETG cap with white TPU disc gasket seated inside.</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="assets/images/1000038723.jpg"><img alt="Completed replacement drain cap installed on the shop vacuum." loading="lazy" src="assets/images/1000038723.jpg"/></a>
+                            <figcaption>Completed replacement drain cap installed on the shop vacuum.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="detail" id="side-expanded">
+                        <h3>Why the repair became part of the project</h3>
+                        <p>I needed the shop vacuum to remove sanding dust from the corpus. Its missing drain cap made a small replacement part necessary. Instead of purchasing a replacement, I measured the existing threads and used SolidWorks to reverse engineer the interface.</p>
+                        <p>V2, V3, V3.5, V4 and V4.5 were successive fit trials.</p>
+                        <p>The final cap used transparent orange PETG, five walls instead of the two used on the V4.5 test ring, 45° chamfers and gear-like external grips. The white TPU seal changed from a ring to a disc. The reported outcome was “Shop vac is airtight.” This was a functional observation, not a measured leak rate.</p>
+                    </div>
+                </section>
+            </main>
+        </div>
+        <footer>
+            CRUX SANCTA · November–December 2026
+            <br/>
+            <em>Gloria Deo Sanctissimo</em>
+        </footer>
+    </body>
+</html>
