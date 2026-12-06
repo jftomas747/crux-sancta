@@ -63,7 +63,7 @@
                         </svg>
                     </div>
                     <div class="inputs">
-                        <label>Mass (kg)<input id="mass" min="0" step="0.1" type="number" value="1"/></label>
+                        <label>Mass (kg)<input id="mass" min="0" step="0.01" type="number" value="1.15"/></label>
                         <label>Outer diameter (mm)<input id="diam" min="0.1" step="0.1" type="number" value="7"/></label>
                         <label>Total fitting length (mm)<input id="length" min="0.1" step="0.1" type="number" value="25.4"/></label>
                         <label>Protrusion (mm)<input id="offset" min="0" step="0.1" type="number" value="3"/></label>
@@ -97,11 +97,11 @@
                     </div>
                     <div class="detail" id="engineering-2">
                         <h3>Creep and load path</h3>
-                        <p>At approximately 1 kg the gravitational load is 9.81 N. Sustained stress in PLA can cause time-dependent deformation and preload relaxation. Avoid unnecessary screw preload, elevated temperature and bending. The nails provide secondary restraint; their actual load share is unknown.</p>
+                        <p>Using the slicer-based estimated PLA mass of 1.15 kg, the nominal gravitational load is 11.28 N, excluding additional finishing and mounting materials. Sustained stress in PLA can cause time-dependent deformation and preload relaxation. Avoid unnecessary screw preload, elevated temperature and bending. The nails provide secondary restraint; their actual load share is unknown.</p>
                     </div>
                     <div class="detail" id="engineering-3">
                         <h3>Protrusion trade-off</h3>
-                        <p>The approximately 3 mm protrusion was intentional to reduce epoxy contamination of threads and aid assembly. For a hypothetical 25.4 mm fitting, embedded length becomes 22.4 mm and nominal cylindrical interface area decreases by 11.8%. This is not a measured loss of strength. A perpendicular 9.81 N force acting through 3 mm gives 0.02943 N·m.</p>
+                        <p>The approximately 3 mm protrusion was intentional to reduce epoxy contamination of threads and aid assembly. For a hypothetical 25.4 mm fitting, embedded length becomes 22.4 mm and nominal cylindrical interface area decreases by 11.8%. This is not a measured loss of strength. A perpendicular 11.28 N force acting through 3 mm gives approximately 0.03384 N·m.</p>
                         <figure>
                             <a href="assets/images/1000038863.jpg"><img alt="Second close-up of the mounting contact and intentional fitting protrusion." loading="lazy" src="assets/images/1000038863.jpg"/></a>
                             <figcaption>Second close-up of the mounting contact and intentional fitting protrusion.</figcaption>
@@ -118,7 +118,7 @@
                     <div class="detail" id="engineering-expanded">
                         <h3>Design alternatives and analytical derivation</h3>
                         <p>The early M5 concept considered heat-setting one or two brass inserts into the curved back. A later proposal used two #8-32 inserts (1 inch at the waist and 1/2 inch at the upper torso) to improve rotational stability. The final assembly instead used one drilled and epoxy-potted fitting with three real nails. The fitting dimensions and material are not verified.</p>
-                        <p>For an illustrative cylindrical interface, A = πDL and nominal stress = F/A. At F = 9.81 N, D = 7 mm and L = 10 mm, A ≈ 219.9 mm² and stress ≈ 0.0446 MPa. This assumes uniform transfer and does not predict pullout strength. With total length 25.4 mm and protrusion 3 mm, the nominal area ratio is 22.4/25.4 = 88.2%. The lost 11.8% is geometric area only.</p>
+                        <p>For an illustrative cylindrical interface, A = πDL and nominal stress = F/A. At F = 11.28 N, D = 7 mm and L = 10 mm, A ≈ 219.9 mm² and stress ≈ 0.0513 MPa. This assumes uniform transfer and does not predict pullout strength. With total length 25.4 mm and protrusion 3 mm, the nominal area ratio is 22.4/25.4 = 88.2%. The lost 11.8% is geometric area only.</p>
                             <svg aria-label="Conceptual heat set versus epoxy potted insert cross sections" role="img" style="width:100%;height:auto" viewbox="0 0 660 250">
                                 <defs>
                                     <pattern height="32" id="g" patternunits="userSpaceOnUse" width="42"><path d="M0 16 Q10 0 21 16 T42 16 M0 32 Q10 16 21 32 T42 32" fill="none" stroke="#9c8055" stroke-width="2"></path></pattern>
