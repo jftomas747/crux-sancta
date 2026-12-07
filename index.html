@@ -28,6 +28,7 @@
             <a href="cost-analysis.html">Cost Analysis</a>
             <a href="gallery.html">Gallery</a>
             <a href="dedication.html">Dedication</a>
+            <a href="index.html#contact">Contact Me</a>
         </nav>
         <div class="hero">
             <div>
@@ -49,6 +50,7 @@
                 <a href="#origin-expanded">Personal testimony</a>
                 <a href="#completion">Completion and blessing</a>
                 <a href="#explore">Explore the build</a>
+                <a href="#contact">Contact Me</a>
             </aside>
             <main>
                 <!-- A Journey of Faith -->
@@ -160,6 +162,21 @@
                             <p>Prayer and lessons learned</p>
                         </div>
                     </div>
+                </section>
+                <!-- Contact Me -->
+                <section id="contact" aria-labelledby="contact-title">
+                    <h2 id="contact-title">Contact Me</h2>
+                    <p>For inquiries, personal messages, or questions about my project, send me a message using the form.</p>
+                    <form class="contact-form" action="https://formspree.io/f/xwlbkzor" method="POST">
+                        <div class="contact-fields">
+                            <label for="contact-name">Name<input id="contact-name" name="name" type="text" autocomplete="name" required/></label>
+                            <label for="contact-email">Email address<input id="contact-email" name="email" type="email" autocomplete="email" required/></label>
+                        </div>
+                        <label for="contact-subject">Subject<input id="contact-subject" name="subject" type="text" required/></label>
+                        <label for="contact-message">Message<textarea id="contact-message" name="message" rows="6" required></textarea></label>
+                        <div hidden><label>Leave this field empty<input name="_gotcha" type="text" tabindex="-1" autocomplete="off"/></label></div>
+                        <button class="button" type="submit">Send message</button>
+                    </form>
                 </section>
             </main>
         </div>

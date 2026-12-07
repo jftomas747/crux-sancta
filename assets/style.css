@@ -440,3 +440,39 @@ section,.detail {
     border-bottom:0;
 }
 
+
+/* Contact form */
+.contact-form {
+    max-width:760px;
+    padding:clamp(16px,3vw,28px);
+    background:#fffaf0;
+    border:1px solid #cdbb98;
+}
+.contact-fields {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:16px;
+}
+.contact-form label {
+    color:#624b2b;
+    font-weight:bold;
+    margin:0 0 16px;
+}
+.contact-form input,.contact-form textarea {
+    display:block;
+    width:100%;
+    margin-top:5px;
+    padding:10px 12px;
+    border:1px solid #a88d5d;
+    border-radius:2px;
+    background:#fffdf7;
+    color:#302820;
+    font:inherit;
+    font-weight:normal;
+}
+.contact-form textarea { resize:vertical; }
+.contact-form .button { font:inherit; cursor:pointer; }
+.contact-form :focus-visible { outline:2px solid #762e29; outline-offset:3px; }
+@media(max-width:550px) {
+    .contact-fields { grid-template-columns:1fr; gap:0; }
+}
